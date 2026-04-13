@@ -1,0 +1,40 @@
+{
+  "drivers": [
+    { "rank": 1, "name": "维斯塔潘", "team": "红牛", "points": 25 },
+    { "rank": 2, "name": "哈贾尔", "team": "红牛", "points": 18 },
+    { "rank": 3, "name": "汉密尔顿", "team": "法拉利", "points": 15 },
+    { "rank": 4, "name": "勒克莱尔", "team": "法拉利", "points": 12 },
+    { "rank": 5, "name": "诺里斯", "team": "迈凯伦", "points": 10 },
+    { "rank": 6, "name": "皮亚斯特里", "team": "迈凯伦", "points": 8 },
+    { "rank": 7, "name": "阿隆索", "team": "阿斯顿马丁", "points": 6 },
+    { "rank": 8, "name": "斯特罗尔", "team": "阿斯顿马丁", "points": 4 },
+    { "rank": 9, "name": "拉塞尔", "team": "梅赛德斯", "points": 2 },
+    { "rank": 10, "name": "安东内利", "team": "梅赛德斯", "points": 1 }
+    { "rank": 11, "name": "霍肯伯格", "team": "奥迪", "points": 1 }
+    { "rank": 12, "name": "博托莱托", "team": "奥迪", "points": 1 }
+    { "rank": 13, "name": "加斯利", "team": "Alpine", "points": 1 }
+    { "rank": 14, "name": "克拉平托", "team": "Alpine", "points": 1 }
+    { "rank": 15, "name": "赛恩斯", "team": "威廉姆斯", "points": 1 }
+    { "rank": 16, "name": "阿尔本", "team": "威廉姆斯", "points": 1 }
+    { "rank": 17, "name": "奥康", "team": "哈斯", "points": 1 }
+    { "rank": 18, "name": "比尔曼", "team": "哈斯", "points": 1 }
+    { "rank": 19, "name": "劳森", "team": "小红牛", "points": 1 }
+    { "rank": 20, "name": "林德布拉德", "team": "小红牛", "points": 1 }
+    { "rank": 21, "name": "佩雷兹", "team": "凯迪拉克", "points": 1 }
+    { "rank": 22, "name": "博塔斯", "team": "凯迪拉克", "points": 1 }
+  ],
+  "constructors": [
+    { "rank": 1, "name": "红牛", "drivers": "维斯塔潘 + 哈贾尔", "points": 43 },
+    { "rank": 2, "name": "法拉利", "drivers": "汉密尔顿 + 勒克莱尔", "points": 27 },
+    { "rank": 3, "name": "迈凯伦", "drivers": "诺里斯 + 皮亚斯特里", "points": 18 },
+    { "rank": 4, "name": "阿斯顿马丁", "drivers": "阿隆索 + 斯特罗尔", "points": 10 },
+    { "rank": 5, "name": "梅赛德斯", "drivers": "拉塞尔 + 安东内利", "points": 3 }
+    { "rank": 6, "name": "奥迪", "drivers": "霍肯伯格 + 博托莱托", "points": 3 }
+    { "rank": 7, "name": "Alpine", "drivers": "加斯利 + 克拉平托", "points": 3 }
+    { "rank": 8, "name": "威廉姆斯", "drivers": "赛恩斯 + 阿尔本", "points": 3 }
+    { "rank": 9, "name": "哈斯", "drivers": "奥康 + 比尔曼", "points": 3 }
+    { "rank": 10, "name": "小红牛", "drivers": "劳森 + 林德布拉德", "points": 3 }
+    { "rank": 11, "name": "凯迪拉克", "drivers": "佩雷兹 + 博塔斯", "points": 3 }
+  ],
+  "lastUpdated": "2025-04-14"
+}
