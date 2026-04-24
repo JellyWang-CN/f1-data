@@ -439,7 +439,7 @@
       "country": "美国",
       "drivers": "佩雷兹 + 博塔斯",
       "points": 0,
-      "teamPrincipal": "格雷姆·劳登‌（Graeme Lowdon）",
+      "teamPrincipal": "格雷姆·劳登（Graeme Lowdon）",
       "owner": "通用汽车",
       "stats": {
         "championships": 0,
