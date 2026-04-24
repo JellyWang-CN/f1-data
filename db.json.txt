@@ -1,40 +1,651 @@
 {
   "drivers": [
-    { "rank": 1, "name": "维斯塔潘", "team": "红牛", "points": 25 },
-    { "rank": 2, "name": "哈贾尔", "team": "红牛", "points": 18 },
-    { "rank": 3, "name": "汉密尔顿", "team": "法拉利", "points": 15 },
-    { "rank": 4, "name": "勒克莱尔", "team": "法拉利", "points": 12 },
-    { "rank": 5, "name": "诺里斯", "team": "迈凯伦", "points": 10 },
-    { "rank": 6, "name": "皮亚斯特里", "team": "迈凯伦", "points": 8 },
-    { "rank": 7, "name": "阿隆索", "team": "阿斯顿马丁", "points": 6 },
-    { "rank": 8, "name": "斯特罗尔", "team": "阿斯顿马丁", "points": 4 },
-    { "rank": 9, "name": "拉塞尔", "team": "梅赛德斯", "points": 2 },
-    { "rank": 10, "name": "安东内利", "team": "梅赛德斯", "points": 1 }
-    { "rank": 11, "name": "霍肯伯格", "team": "奥迪", "points": 1 }
-    { "rank": 12, "name": "博托莱托", "team": "奥迪", "points": 1 }
-    { "rank": 13, "name": "加斯利", "team": "Alpine", "points": 1 }
-    { "rank": 14, "name": "克拉平托", "team": "Alpine", "points": 1 }
-    { "rank": 15, "name": "赛恩斯", "team": "威廉姆斯", "points": 1 }
-    { "rank": 16, "name": "阿尔本", "team": "威廉姆斯", "points": 1 }
-    { "rank": 17, "name": "奥康", "team": "哈斯", "points": 1 }
-    { "rank": 18, "name": "比尔曼", "team": "哈斯", "points": 1 }
-    { "rank": 19, "name": "劳森", "team": "小红牛", "points": 1 }
-    { "rank": 20, "name": "林德布拉德", "team": "小红牛", "points": 1 }
-    { "rank": 21, "name": "佩雷兹", "team": "凯迪拉克", "points": 1 }
-    { "rank": 22, "name": "博塔斯", "team": "凯迪拉克", "points": 1 }
+    {
+      "name": "维斯塔潘",
+      "englishName": "Max Verstappen",
+      "countryCode": "nl",
+      "team": "红牛",
+      "points": 12,
+      "stats": {
+        "championships": 4,
+        "wins": 71,
+        "podiums": 127,
+        "poles": 48
+      }
+    },
+    {
+      "name": "哈贾尔",
+      "englishName": "Isack Hadjar",
+      "countryCode": "fr",
+      "team": "红牛",
+      "points": 4,
+      "stats": {
+        "championships": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    },
+    {
+      "name": "汉密尔顿",
+      "englishName": "Lewis Hamilton",
+      "countryCode": "gb",
+      "team": "法拉利",
+      "points": 41,
+      "stats": {
+        "championships": 7,
+        "wins": 105,
+        "podiums": 203,
+        "poles": 104
+      }
+    },
+    {
+      "name": "勒克莱尔",
+      "englishName": "Charles Leclerc",
+      "countryCode": "mc",
+      "team": "法拉利",
+      "points": 49,
+      "stats": {
+        "championships": 0,
+        "wins": 8,
+        "podiums": 52,
+        "poles": 27
+      }
+    },
+    {
+      "name": "诺里斯",
+      "englishName": "Lando Norris",
+      "countryCode": "gb",
+      "team": "迈凯伦",
+      "points": 25,
+      "stats": {
+        "championships": 1,
+        "wins": 11,
+        "podiums": 44,
+        "poles": 16
+      }
+    },
+    {
+      "name": "皮亚斯特里",
+      "englishName": "Oscar Piastri",
+      "countryCode": "au",
+      "team": "迈凯伦",
+      "points": 21,
+      "stats": {
+        "championships": 0,
+        "wins": 9,
+        "podiums": 27,
+        "poles": 6
+      }
+    },
+    {
+      "name": "阿隆索",
+      "englishName": "Fernando Alonso",
+      "countryCode": "es",
+      "team": "阿斯顿马丁",
+      "points": 6,
+      "stats": {
+        "championships": 2,
+        "wins": 32,
+        "podiums": 106,
+        "poles": 22
+      }
+    },
+    {
+      "name": "斯特罗尔",
+      "englishName": "Lance Stroll",
+      "countryCode": "ca",
+      "team": "阿斯顿马丁",
+      "points": 4,
+      "stats": {
+        "championships": 0,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 1
+      }
+    },
+    {
+      "name": "拉塞尔",
+      "englishName": "George Russell",
+      "countryCode": "gb",
+      "team": "梅赛德斯",
+      "points": 63,
+      "stats": {
+        "championships": 0,
+        "wins": 6,
+        "podiums": 26,
+        "poles": 8
+      }
+    },
+    {
+      "name": "安东内利",
+      "englishName": "Kimi Antonelli",
+      "countryCode": "it",
+      "team": "梅赛德斯",
+      "points": 72,
+      "stats": {
+        "championships": 0,
+        "wins": 2,
+        "podiums": 5,
+        "poles": 2
+      }
+    },
+    {
+      "name": "霍肯伯格",
+      "englishName": "Nico Hülkenberg",
+      "countryCode": "de",
+      "team": "奥迪",
+      "points": 0,
+      "stats": {
+        "championships": 0,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 1
+      }
+    },
+    {
+      "name": "博托莱托",
+      "englishName": "Gabriel Bortoleto",
+      "countryCode": "br",
+      "team": "奥迪",
+      "points": 2,
+      "stats": {
+        "championships": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    },
+    {
+      "name": "加斯利",
+      "englishName": "Pierre Gasly",
+      "countryCode": "fr",
+      "team": "Alpine",
+      "points": 15,
+      "stats": {
+        "championships": 0,
+        "wins": 1,
+        "podiums": 4,
+        "poles": 0
+      }
+    },
+    {
+      "name": "克拉平托",
+      "englishName": "Franco Colapinto",
+      "countryCode": "ar",
+      "team": "Alpine",
+      "points": 1,
+      "stats": {
+        "championships": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    },
+    {
+      "name": "赛恩斯",
+      "englishName": "Carlos Sainz",
+      "countryCode": "es",
+      "team": "威廉姆斯",
+      "points": 2,
+      "stats": {
+        "championships": 0,
+        "wins": 4,
+        "podiums": 29,
+        "poles": 6
+      }
+    },
+    {
+      "name": "阿尔本",
+      "englishName": "Alexander Albon",
+      "countryCode": "th",
+      "team": "威廉姆斯",
+      "points": 0,
+      "stats": {
+        "championships": 0,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      }
+    },
+    {
+      "name": "奥康",
+      "englishName": "Esteban Ocon",
+      "countryCode": "fr",
+      "team": "哈斯",
+      "points": 1,
+      "stats": {
+        "championships": 0,
+        "wins": 1,
+        "podiums": 4,
+        "poles": 0
+      }
+    },
+    {
+      "name": "比尔曼",
+      "englishName": "Oliver Bearman",
+      "countryCode": "gb",
+      "team": "哈斯",
+      "points": 17,
+      "stats": {
+        "championships": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    },
+    {
+      "name": "劳森",
+      "englishName": "Liam Lawson",
+      "countryCode": "nz",
+      "team": "小红牛",
+      "points": 10,
+      "stats": {
+        "championships": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    },
+    {
+      "name": "林德布拉德",
+      "englishName": "Arvid Lindblad",
+      "countryCode": "se",
+      "team": "小红牛",
+      "points": 4,
+      "stats": {
+        "championships": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    },
+    {
+      "name": "佩雷兹",
+      "englishName": "Sergio Pérez",
+      "countryCode": "mx",
+      "team": "凯迪拉克",
+      "points": 0,
+      "stats": {
+        "championships": 0,
+        "wins": 6,
+        "podiums": 39,
+        "poles": 3
+      }
+    },
+    {
+      "name": "博塔斯",
+      "englishName": "Valtteri Bottas",
+      "countryCode": "fi",
+      "team": "凯迪拉克",
+      "points": 0,
+      "stats": {
+        "championships": 0,
+        "wins": 10,
+        "podiums": 67,
+        "poles": 20
+      }
+    }
   ],
   "constructors": [
-    { "rank": 1, "name": "红牛", "drivers": "维斯塔潘 + 哈贾尔", "points": 43 },
-    { "rank": 2, "name": "法拉利", "drivers": "汉密尔顿 + 勒克莱尔", "points": 27 },
-    { "rank": 3, "name": "迈凯伦", "drivers": "诺里斯 + 皮亚斯特里", "points": 18 },
-    { "rank": 4, "name": "阿斯顿马丁", "drivers": "阿隆索 + 斯特罗尔", "points": 10 },
-    { "rank": 5, "name": "梅赛德斯", "drivers": "拉塞尔 + 安东内利", "points": 3 }
-    { "rank": 6, "name": "奥迪", "drivers": "霍肯伯格 + 博托莱托", "points": 3 }
-    { "rank": 7, "name": "Alpine", "drivers": "加斯利 + 克拉平托", "points": 3 }
-    { "rank": 8, "name": "威廉姆斯", "drivers": "赛恩斯 + 阿尔本", "points": 3 }
-    { "rank": 9, "name": "哈斯", "drivers": "奥康 + 比尔曼", "points": 3 }
-    { "rank": 10, "name": "小红牛", "drivers": "劳森 + 林德布拉德", "points": 3 }
-    { "rank": 11, "name": "凯迪拉克", "drivers": "佩雷兹 + 博塔斯", "points": 3 }
+    {
+      "name": "梅赛德斯",
+      "englishName": "Mercedes",
+      "countryCode": "gb",
+      "country": "英国",
+      "drivers": "拉塞尔 + 安东内利",
+      "points": 135,
+      "teamPrincipal": "托托·沃尔夫（Toto Wolff）",
+      "owner": "梅赛德斯-奔驰集团（33.3%）、托托·沃尔夫、英力士",
+      "stats": {
+        "championships": 8,
+        "wins": 134,
+        "podiums": 300,
+        "poles": 109
+      }
+    },
+    {
+      "name": "法拉利",
+      "englishName": "Ferrari",
+      "countryCode": "it",
+      "country": "意大利",
+      "drivers": "汉密尔顿 + 勒克莱尔",
+      "points": 90,
+      "teamPrincipal": "弗雷德里克·瓦塞尔（Frédéric Vasseur）",
+      "owner": "法拉利公司（Exor集团控股）",
+      "stats": {
+        "championships": 16,
+        "wins": 248,
+        "podiums": 829,
+        "poles": 203
+      }
+    },
+    {
+      "name": "迈凯伦",
+      "englishName": "McLaren",
+      "countryCode": "gb",
+      "country": "英国",
+      "drivers": "诺里斯 + 皮亚斯特里",
+      "points": 46,
+      "teamPrincipal": "安德里亚·斯特拉（Andrea Stella）",
+      "owner": "巴林主权基金（Mumtalakat）",
+      "stats": {
+        "championships": 10,
+        "wins": 203,
+        "podiums": 641,
+        "poles": 155
+      }
+    },
+    {
+      "name": "哈斯",
+      "englishName": "Haas",
+      "countryCode": "us",
+      "country": "美国",
+      "drivers": "奥康 + 比尔曼",
+      "points": 18,
+      "teamPrincipal": "小松礼雄（Ayao Komatsu）",
+      "owner": "吉恩·哈斯",
+      "stats": {
+        "championships": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 1
+      }
+    },
+    {
+      "name": "Alpine",
+      "englishName": "Alpine",
+      "countryCode": "fr",
+      "country": "法国",
+      "drivers": "加斯利 + 克拉平托",
+      "points": 16,
+      "teamPrincipal": "弗拉维奥·布里亚托利（Flavio Briatore）",
+      "owner": "雷诺集团",
+      "stats": {
+        "championships": 2,
+        "wins": 35,
+        "podiums": 60,
+        "poles": 51
+      }
+    },
+    {
+      "name": "红牛",
+      "englishName": "Red Bull",
+      "countryCode": "at",
+      "country": "奥地利",
+      "drivers": "维斯塔潘 + 哈贾尔",
+      "points": 16,
+      "teamPrincipal": "劳伦特·梅基斯（Laurent Mekies）",
+      "owner": "红牛有限公司",
+      "stats": {
+        "championships": 6,
+        "wins": 130,
+        "podiums": 297,
+        "poles": 111
+      }
+    },
+    {
+      "name": "小红牛",
+      "englishName": "Racing Bulls",
+      "countryCode": "it",
+      "country": "意大利",
+      "drivers": "劳森 + 林德布拉德",
+      "points": 14,
+      "teamPrincipal": "阿兰·佩尔曼（Alan Permane）",
+      "owner": "红牛有限公司",
+      "stats": {
+        "championships": 0,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 1
+      }
+    },
+    {
+      "name": "奥迪",
+      "englishName": "Audi",
+      "countryCode": "de",
+      "country": "德国",
+      "drivers": "霍肯伯格 + 博托莱托",
+      "points": 2,
+      "teamPrincipal": "马蒂亚·比诺托（Mattia Binotto）",
+      "owner": "奥迪集团",
+      "stats": {
+        "championships": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    },
+    {
+      "name": "威廉姆斯",
+      "englishName": "Williams",
+      "countryCode": "gb",
+      "country": "英国",
+      "drivers": "赛恩斯 + 阿尔本",
+      "points": 2,
+      "teamPrincipal": "詹姆斯·沃尔斯（James Vowles）",
+      "owner": "多里尔顿资本",
+      "stats": {
+        "championships": 9,
+        "wins": 114,
+        "podiums": 313,
+        "poles": 128
+      }
+    },
+    {
+      "name": "凯迪拉克",
+      "englishName": "Cadillac",
+      "countryCode": "us",
+      "country": "美国",
+      "drivers": "佩雷兹 + 博塔斯",
+      "points": 0,
+      "teamPrincipal": "格雷姆·劳登‌（Graeme Lowdon）",
+      "owner": "通用汽车",
+      "stats": {
+        "championships": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    },
+    {
+      "name": "阿斯顿马丁",
+      "englishName": "Aston Martin",
+      "countryCode": "gb",
+      "country": "英国",
+      "drivers": "阿隆索 + 斯特罗尔",
+      "points": 0,
+      "teamPrincipal": "阿德里安·纽维（Adrian Newey）",
+      "owner": "劳伦斯·斯特罗尔等",
+      "stats": {
+        "championships": 0,
+        "wins": 0,
+        "podiums": 9,
+        "poles": 0
+      }
+    }
   ],
-  "lastUpdated": "2025-04-14"
+  "jokes": [
+    {
+      "id": 1,
+      "title": "窝法乙烷",
+      "content": "“窝法乙烷”是“我法已完”的谐音。作为F1唯一从未缺席任何一个赛季的豪门，法拉利近年却频频翻车——引擎被人吐槽“比别人慢半拍”，全年无分站冠军，车迷急得在弹幕疯狂刷“窝法乙烷”。后来连“完了”都不够用，又衍生出“窝法氦镁烷”（化学元素凑成“完犊子”）。当法拉利偶尔回光返照的时候，车迷又会刷“窝法氦煤烷！”表示“还没完”。老车迷的倔强就是：骂归骂，每场比赛前还是会忍不住期待“万一这站法拉利支棱起来了呢？”",
+      "extra": ""
+    },
+    {
+      "id": 2,
+      "title": "GP2 Engine！",
+      "content": "2015年迈凯伦和本田合作研发引擎，结果引擎拉胯得离谱，车子像被按了慢放键。当时的顶级车手阿隆索在车队无线电里忍不住爆粗：“这根本不是F1引擎，这是GP2引擎！”（GP2是F1的“小弟赛事”，速度差一大截）。后来每次迈凯伦遇到引擎问题，弹幕都会整齐划一地刷“GP2 Engine警告”。连车队自己都玩梗——阿隆索回归迈凯伦时，官推还发了个“这次没有GP2引擎了”的表情包。",
+      "extra": ""
+    },
+    {
+      "id": 3,
+      "title": "勒克莱尔：I am stupid",
+      "content": "2019年阿塞拜疆大奖赛排位赛，勒克莱尔本来能冲杆位，结果没控制好车速直接撞墙。赛后采访他红着眼眶挠头：“I am stupid. I made a mistake.”（我好蠢，我犯了个错）。这段采访直接火出圈，车迷一边心疼他一边把“我好蠢”做成表情包。后来勒克莱尔再拿好成绩，大家就会刷“那个说自己蠢的小子，现在厉害啦！”",
+      "extra": ""
+    },
+    {
+      "id": 4,
+      "title": "勒克莱尔：Must be the water",
+      "content": "勒克莱尔在2025年比赛中和工程师有一段无厘头对话，他说了一句“Must be the water”。这个饮水机梗引爆了2026年F1中国大奖赛在海外媒体上的传播，播放超过两千万次，法拉利车队在社交媒体上还专门回复：“Oh we know”。",
+      "extra": ""
+    },
+    {
+      "id": 5,
+      "title": "维斯塔潘：“塔炮”&“唯一真神”",
+      "content": "维斯塔潘出道时年轻气盛、开车鲁莽，激进驾驶如同赛道上的炮弹，因此被叫“塔炮”。他还私下脾气暴躁，一言不合就发火，向各种人开炮。但在F1 meme模板视频里，他永远是最后出场的那个最强车手，弹幕刷“唯一真神”。另外他在摩纳哥站抱怨赛道太窄的时候，还戏谑说“不如给赛车装上香蕉皮发射器”。",
+      "extra": ""
+    },
+    {
+      "id": 6,
+      "title": "博塔斯：“顶级车手”&“博一圈”&“博77”",
+      "content": "博塔斯离开梅奔去阿尔法罗密欧和周冠宇搭档的时候，五星体育解说一改往常调侃，称其为“顶级车手”——一来是为了给新秀周冠宇找台阶下（没击败顶级车手也正常，击败了就是天赋异禀），二来是奉承博塔斯希望他多带一带中国新车手。中国车迷还给他起了个外号“博77”（他的车号是77）。博塔斯也有著名的“博一圈”——排位赛能爆发出惊人单圈速度，就算开阿尔法罗密欧也能冲进前五。但每次起步完，大家就怕听到“博塔斯起步晕厥”。",
+      "extra": ""
+    },
+    {
+      "id": 7,
+      "title": "博塔斯：“一杆清台”&“亨格罗宁导弹基地”",
+      "content": "出自2021年匈牙利大奖赛发车阶段。博塔斯打滑没刹住，追尾了前车诺里斯，一杆子下去把桌上的球全撞开了，引发了连环撞车导致多名车手被撞出赛道。因为赛道叫亨格罗宁赛道，于是被调侃为“亨格罗宁导弹基地”。",
+      "extra": ""
+    },
+    {
+      "id": 8,
+      "title": "汉密尔顿：世界一辆方程式锦标赛",
+      "content": "同样来自2021年匈牙利大奖赛。发车连环撞后出示红旗，所有车队都换上半雨胎。结果红旗结束后雨停了，其他14位车手心照不宣全回维修区换干胎，唯独汉密尔顿为保住领跑位置没换。于是诞生了F1历史上史无前例的仅一台车发车的名场面——汉密尔顿独自一人发车跑了整整两分钟！",
+      "extra": ""
+    },
+    {
+      "id": 9,
+      "title": "汉密尔顿：休赛期“刷支线任务”",
+      "content": "休赛期的汉密尔顿直接把价值300万美元的法拉利F40开上东京街头玩漂移，副驾坐着金·卡戴珊。视频在Reddit上冲顶，有车迷评价：“主线通关七次，现在开始刷支线任务。”",
+      "extra": ""
+    },
+    {
+      "id": 10,
+      "title": "佩雷斯：“保胎大师”&“墨西哥国防部长”",
+      "content": "佩雷斯在倍耐力轮胎极不耐磨的年代，多次把轮胎用到匪夷所思的圈数且不掉速度，因此得名“保胎大师”。此外因为长相酷似汤姆·克鲁斯，被称为“围场阿汤哥”。他还以出色的防守能力著称，连七届总冠军汉密尔顿都经常在他手上吃亏，因此被叫“墨西哥国防部长”。",
+      "extra": ""
+    },
+    {
+      "id": 11,
+      "title": "维特尔：“歪头”&“儿法梦”",
+      "content": "维特尔的名字Sebastian Vettel发音像“歪头”，所以被叫“歪头”。他还在2016年加拿大大奖赛赛后采访说“每个人都是法拉利粉丝，即使他不是法拉利的粉丝，那他也是法拉利的粉丝”，衍生出“儿法梦”这个梗——很多车手小时候都穿过带法拉利logo的衣服，梦想开红色法拉利驰骋赛场。然而正如老车迷所说：“儿法梦的尽头是成为儿法梦受害者联盟的一员”。",
+      "extra": ""
+    },
+    {
+      "id": 12,
+      "title": "莱科宁：“冰人”&“战地记者”",
+      "content": "Kimi来自芬兰，极地冰雪造就了他沉默寡言、面无表情的性格，所以叫“冰人”。他还有一个名号叫“战地记者”——形容那些惊险躲过撞车事故毫发无损、并完整记录事故过程的车手。莱科宁是记者中“作品”最多的一位。",
+      "extra": ""
+    },
+    {
+      "id": 13,
+      "title": "拉提菲：“拉导”",
+      "content": "2021年阿布扎比收官战，汉密尔顿一直领跑、领先维斯塔潘10多秒，夺冠优势极大。结果倒数第5圈拉提菲失误撞墙引发安全车，把差距全部抹平。最后一圈维斯塔潘绝杀汉密尔顿，拿下职业生涯第一个车手总冠军，汉密尔顿错失了第八冠。拉提菲从此一战成名，“导”的意思是“导演”，专指在关键时刻创造剧情（撞车）改写整个比赛局面的人。",
+      "extra": ""
+    },
+    {
+      "id": 14,
+      "title": "科维亚特：“鱼雷”",
+      "content": "2016年上海大奖赛，科维亚特差点撞上维特尔，赛后维特尔说“你就像个鱼雷一样冲过来”。没想到同年在俄罗斯大奖赛，科维亚特又向维特尔发射了“鱼雷”——这次射中了，还是连发两发。",
+      "extra": ""
+    },
+    {
+      "id": 15,
+      "title": "罗斯伯格：“十五冠王”",
+      "content": "F1历史上有两位七冠王：舒马赫和汉密尔顿。罗斯伯格刚好和这两位都做过队友，还击败过他们。网友调侃：那么只要打败过七冠王队友，就意味着队友的七冠也可以收入囊中，再算上他自己的一冠——7+7+1=15，“十五冠王”诞生了。",
+      "extra": ""
+    },
+    {
+      "id": 16,
+      "title": "奥康：“皮鞋”",
+      "content": "奥康的名字发音像“奥康鞋业”，所以被叫“皮鞋”。加斯利还曾一本正经地评价摩纳哥最好吃的东西：“是乐扣家的饭，他做什么我都吃”。",
+      "extra": ""
+    },
+    {
+      "id": 17,
+      "title": "角田裕毅：“脚甜”",
+      "content": "名字谐音梗，直接叫“脚甜”。",
+      "extra": ""
+    },
+    {
+      "id": 18,
+      "title": "周冠宇：“战地记者二代、围场仙人掌”",
+      "content": "莱科宁退役后，周冠宇似乎接过了前辈的衣钵，经常在事故中惊险躲过并完好记录全程。周冠宇“围场仙人掌”的绰号，源于2023年卡塔尔大奖赛那场极端高温的“炼狱”之战。当赛道温度逼近60°C、多名车手因中暑虚脱甚至退赛时，周冠宇凭借赛前穿外套进行高温适应训练的“独门秘籍”，从第19位一路狂追至第9名完赛，赛后脱水3公斤却依然坚挺。车迷惊叹他像沙漠中的仙人掌一样——越干旱炎热，越能逆势生长、顽强绽放，这个外号也从此成为周冠宇坚韧适应力的专属符号。",
+      "extra": ""
+    },
+    {
+      "id": 19,
+      "title": "韦伯：“起步昏厥”",
+      "content": "车手马克·韦伯曾因失误松油导致起步过慢，被五星体育解说员吐槽“韦伯的起步简直让人昏厥”，后来就成了一个梗，用来形容发挥不佳的起步。",
+      "extra": ""
+    },
+    {
+      "id": 20,
+      "title": "五星体育：“奶谁谁死”",
+      "content": "五星体育的解说经常在直播间“狂奶”各个车队或车手，结果通常是话刚说完就撞了、失误了、出安全车了，基本无人生还。车迷称其为“五星毒奶”。",
+      "extra": ""
+    },
+    {
+      "id": 21,
+      "title": "“Let Michael pass”——F1最著名车队指令",
+      "content": "F1历史上最著名的“工具人”名场面，车队无线电里传出“Let Michael pass to the championship”，要求二号车手给舒马赫让车。",
+      "extra": ""
+    },
+    {
+      "id": 22,
+      "title": "“No Mikey, no！”——托托·沃尔夫名句",
+      "content": "2021年阿布扎比收官战最后关头，梅奔领队托托·沃尔夫在无线电里对赛事总监迈克尔·马西大喊：“No Michael, no no Michael! That was so not right！”但因为他奥地利口音的问题，大家听成了“No Mikey, no！”从此成了经典梗，连维斯塔潘都在模拟赛车事故中故意喊这句话来调侃托托。",
+      "extra": ""
+    },
+    {
+      "id": 23,
+      "title": "F1 meme——“速度の小曲”",
+      "content": "2024年中国网络开始流行起来的梗，源于F1排位赛单圈车载视频。最初是剪辑杆位圈配上《Sea of Tranquility》来表现压迫感，后来有人在视频开头放上“离上课还剩两分钟时”“当女朋友说她爸妈还有两分钟回来时”这类文案，画面中的时间均为两分钟内，形成强烈的搞笑反差。随后该梗又演变成“人物一个比一个重量级”的出场模板，被各类动漫、游戏群体用来表达最重量级的存在。",
+      "extra": ""
+    },
+    {
+      "id": 24,
+      "title": "“唯一真神”",
+      "content": "由于F1 meme模板视频最后出现的车手是维斯塔潘，车迷在他出场的时候刷“唯一真神”弹幕。后来在各种创作者玩梗的时候，都会把最重量级的人物或行为P在维斯塔潘的头上来表达最具含金量。",
+      "extra": ""
+    },
+    {
+      "id": 25,
+      "title": "围场弹幕三连",
+      "content": "看F1直播时弹幕高频词：“窝法乙烷”“GP2 Engine”“工具人警告”——基本能概括法拉利的现状、迈凯伦的引擎槽点以及所有二号车手的日常。",
+      "extra": ""
+    },
+    {
+      "id": 26,
+      "title": "“狮子防守”",
+      "content": "弹幕梗，用来调侃车手在赛道上的强硬防守。有一句经典调侃是：“狮子防守，车手心慌，观众笑场。”",
+      "extra": ""
+    },
+    {
+      "id": 27,
+      "title": "“Plan F”",
+      "content": "由三位女车迷发起的F1闲谈播客节目名称，也被车迷用来调侃车队策略——“Plan A到Plan E都行不通，只能上Plan F了！”",
+      "extra": ""
+    },
+    {
+      "id": 28,
+      "title": "“木瓜规则”",
+      "content": "迈凯伦要求两位车手在争夺冠军时遵循的驾驶标准，被车迷戏称为“木瓜规则”——规则很简单：别撞上彼此。皮亚斯特里在接受采访时笑着解释：“‘木瓜规则’一直被过度解读，实际情况远没有这么复杂。”",
+      "extra": ""
+    },
+    {
+      "id": 29,
+      "title": "“装香蕉皮发射器”",
+      "content": "维斯塔潘调侃摩纳哥站的赛道已经窄到没法正常超车了，戏谑说：“不如给赛车装上香蕉皮发射器！”这句讽刺直接戳中核心矛盾：在5米长、800公斤重的现代F1怪兽面前，蒙特卡洛赛道已沦为囚笼。",
+      "extra": ""
+    },
+    {
+      "id": 30,
+      "title": "“撞态奇佳”",
+      "content": "出自2021年F1比利时站排位赛，兰多·诺里斯面对大雨采取干地走线，却最终导致撞车退赛。这个梗用来形容某人在某个场景中状态或表现非常好，但结果却出现了令人意外和讽刺的翻车情况。",
+      "extra": ""
+    }
+  ],
+  "lastUpdated": "2025-04-22"
 }
